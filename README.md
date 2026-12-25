@@ -30,7 +30,7 @@ flowchart LR
 ## 🛠️ Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,sklearn,pytorch,tensorflow,docker,aws,git,github&theme=dark" alt="Python, scikit-learn, PyTorch, TensorFlow, Docker, AWS, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=py,sklearn,aws,git,github&theme=dark" alt="Python, scikit-learn, PyTorch, TensorFlow, Docker, AWS, Git, GitHub" />
 </p>
 
 <p align="center">
